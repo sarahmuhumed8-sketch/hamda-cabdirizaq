@@ -1,0 +1,2 @@
+# hamda-cabdirizaq
+java project
